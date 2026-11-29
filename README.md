@@ -109,6 +109,85 @@ To evaluate diagnostic robustness across varying radiologist annotation budgets,
 
 ---
 
+## 🧪 Comprehensive Experiments Index & Findings Directory
+
+Every hypothesis, ablation, and federated configuration explored throughout this project is tracked with reproducible code, artifacts, and evaluation reports across `experiments/`:
+
+### 📑 Master Experiment Map
+
+| Track / Investigation | Directory Location | Primary Artifacts & Reports | Model Setup & Config | Key Empirical Findings |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. Privacy-Preserving DP-SGD Foundation Model** | [`experiments/vit_tiny_dp_experiment/`](experiments/vit_tiny_dp_experiment/README.md) | `flame_round_099.pt`<br>`optimal_proto_head_k20.pt`<br>`results/results.md`<br>`results/dp_vs_nondp_comparison.json` | ViT-Tiny (192-dim, 100 Rds)<br>DP-SGD ($C=1.0, \sigma=1.1, \delta=10^{-5}$)<br>`configs/kaggle_dp_vit_tiny_100round.yaml` | **81.78% Single Head AUC**, **80.84% Ensemble AUC** at $K=20$. Minimal privacy cost (-1.03% AUC) with formal $(\epsilon, \delta)$ privacy bounds. |
+| **2. Unconstrained Non-DP Foundation Baseline** | [`experiments/stage2_round099_checkpoint/`](experiments/stage2_round099_checkpoint/) | `flame_round_099.pt`<br>`experiments/ablation_studies/` | ViT-Tiny (192-dim, 100 Rds)<br>Standard FedAvg (No DP)<br>`configs/kaggle_suhas_100round.yaml` | **84.97% ROC-AUC**, **80.29% Accuracy**, **84.39% Specificity** (Peak $K=20$ 5-Head Ensemble). |
+| **3. Prototypical Metric Adaptation Suite (1–7)** | [`experiments/ablation_studies/prototypical_head/`](experiments/ablation_studies/prototypical_head/README.md) | 7 sub-study reports & JSONs<br>`final_chosen_head_summary.md`<br>`final_head_kshot_scaling.json` | 2-Layer MLP ($192 \to 128 \to 128$)<br>GELU, LayerNorm, Residual Skip<br>Cosine similarity ($\tau=10.0$) | Identified optimal distance metric, head depth, prototype aggregation, and bagging ensemble. |
+| **4. Frozen vs. Unfrozen Encoder Ablation** | [`experiments/ablation_studies/frozen_vs_unfrozen/`](experiments/ablation_studies/frozen_vs_unfrozen/summary.md) | `summary.md`<br>`results.json`<br>`support_study_ids.json` | ViT-Tiny Encoder (Frozen vs Full Backprop) | Freezing encoder is essential; unfreezing causes catastrophic overfitting on $K \le 20$ scans. |
+| **5. Federated Round Maturation (R49 vs R99)** | [`experiments/ablation_studies/round49_vs_round99/`](experiments/ablation_studies/round49_vs_round99/) | `round049_results.json`<br>`round099_results.json` | ViT-Tiny at Round 49 vs Round 99 | Feature separation steadily increases across rounds; R99 yields significantly tighter class clusters. |
+| **6. Fast 30-Round Federated Baseline** | [`experiments/ablation_30_round/`](experiments/ablation_30_round/) | `metrics/stage2_k5_round029.json`<br>`metrics/stage2_k20_round029.json`<br>`logs/training_log.json` | ViT-Tiny (30 Rds, FedAvg/FedProx)<br>`configs/stage2_30round_k20.yaml` | Rapid convergence testing: $K=20$ preserves >60% recall on out-of-distribution Montgomery. |
+| **7. Backbone Architecture Scaling (ViT-Small)** | [`experiments/vit_small/`](experiments/vit_small/README.md) | `README.md`<br>`results/results.md`<br>`configs/vit_small_384.yaml` | ViT-Small (384-dim, ~22M params)<br>`configs/kaggle_vit_small_384.yaml` | Model capacity scaling analysis; establishes parameter-efficiency frontier between ViT-Tiny and ViT-Small. |
+| **8. Production Edge Deployment Models** | [`experiments/models/`](experiments/models/) | `optimal_proto_head_k20.pt` | Adapted K=20 Prototypical Head (168 KB) | Deployed live to FastAPI backend on Render and React dashboard on Vercel. |
+
+---
+
+### 🔍 Detailed Breakdown of Investigation Tracks
+
+#### Track 1: Differentially Private ViT-Tiny (`experiments/vit_tiny_dp_experiment/`)
+- **Objective**: Establish whether formal differential privacy can be guaranteed during decentralized pretraining without degrading clinical screening accuracy.
+- **Setup**: 10 simulated hospitals, Dirichlet statistical heterogeneity ($\alpha=1.0$), sample-level gradient clipping ($C=1.0$), Gaussian perturbation ($\sigma=1.1$), target failure probability $\delta=10^{-5}$, cumulative Rényi DP accounting.
+- **Key Artifacts**:
+  - Checkpoint: [`experiments/vit_tiny_dp_experiment/checkpoints/flame_round_099.pt`](experiments/vit_tiny_dp_experiment/checkpoints/flame_round_099.pt) (37.75 MB, tracked).
+  - Head: [`experiments/vit_tiny_dp_experiment/checkpoints/optimal_proto_head_k20.pt`](experiments/vit_tiny_dp_experiment/checkpoints/optimal_proto_head_k20.pt) (168 KB, tracked).
+  - Documentation & Reproduction: [`experiments/vit_tiny_dp_experiment/README.md`](experiments/vit_tiny_dp_experiment/README.md)
+  - Detailed Results & Analysis: [`experiments/vit_tiny_dp_experiment/results/results.md`](experiments/vit_tiny_dp_experiment/results/results.md)
+  - Comparative JSON: [`experiments/vit_tiny_dp_experiment/results/dp_vs_nondp_comparison.json`](experiments/vit_tiny_dp_experiment/results/dp_vs_nondp_comparison.json)
+
+#### Track 2: Non-DP Foundation Baseline (`experiments/stage2_round099_checkpoint/`)
+- **Objective**: Determine the upper bound of clinical accuracy under unperturbed decentralized federated learning.
+- **Setup**: 100 communication rounds with standard FedAvg aggregation across 10 hospital silos.
+- **Key Artifacts**:
+  - Checkpoint: `experiments/stage2_round099_checkpoint/flame_round_099.pt` (34.6 MB).
+  - Primary result: Achieves **84.97% ROC-AUC**, **80.29% Accuracy**, and **84.39% Specificity** on Shenzhen Hospital ($N=662$) using the 5-Head Bagging Ensemble.
+
+#### Track 3: Prototypical Adaptation Ablations 1–7 (`experiments/ablation_studies/prototypical_head/`)
+A structured 7-part ablation suite dedicated to solving zero-backpropagation few-shot metric adaptation at edge clinic stations:
+1. **Distance Metric Comparison** ([`1_distance_metrics/`](experiments/ablation_studies/prototypical_head/1_distance_metrics/results.md)): Evaluated Cosine, Euclidean, Manhattan, Chebyshev, and Minkowski metrics. Cosine similarity with inverse temperature scaling ($\tau = 10.0$) proved superior due to scale invariance on normalized embeddings.
+2. **Head Architecture Search** ([`2_architectures/`](experiments/ablation_studies/prototypical_head/2_architectures/results.md)): Compared Linear Probe, 1-Layer MLP, 2-Layer MLP ($192 \to 128 \to 128$), and Cosine Classifier. The 2-layer MLP with residual skip and GELU activation achieved optimal latent separation ($\cos(c_0, c_1) \to 0.607$).
+3. **Prototype Aggregation Formulation** ([`3_prototype_aggregation/`](experiments/ablation_studies/prototypical_head/3_prototype_aggregation/results.md)): Analyzed arithmetic mean vs median vs trimmed mean centroids. Mean normalized vectors yielded the most robust class prototypes.
+4. **Few-Shot Support Scaling** ([`4_k_shot_scaling/`](experiments/ablation_studies/prototypical_head/4_k_shot_scaling/final_chosen_head_summary.md)): Benchmarked $K \in \{3, 5, 10, 15, 20, 30\}$ shots per class on Shenzhen and Montgomery cohorts. Identified $K=20$ as the canonical clinical sweet spot.
+5. **Support Sampling Robustness** ([`5_seed_robustness/`](experiments/ablation_studies/prototypical_head/5_seed_robustness/results.md)): Analyzed performance variance across 5 distinct random seeds (42, 101, 202, 303, 404), revealing sensitivity to unrepresentative support scans.
+6. **Episodic Adaptation Epochs** ([`6_training_epochs/`](experiments/ablation_studies/prototypical_head/6_training_epochs/results.md)): Tested 0 (zero-shot centroid), 10, 30, 50, and 100 epochs of Leave-One-Out (LOO) training. 50 epochs provided peak metric convergence without overfitting.
+7. **Head Ensembling Optimization** ([`7_head_optimization_and_ensembling/`](experiments/ablation_studies/prototypical_head/7_head_optimization_and_ensembling/results.md)): Introduced the 5-Head Multi-Support Bagging Ensemble, eliminating support set variance and achieving our peak clinical metrics (**84.97% AUC**, **80.29% Accuracy**).
+
+#### Track 4: Encoder Freezing Strategy (`experiments/ablation_studies/frozen_vs_unfrozen/`)
+- Evaluated whether fine-tuning the ViT encoder during downstream adaptation improves performance.
+- **Finding**: Fine-tuning backpropagating through 5.7M parameters on $2K$ labeled scans causes catastrophic overfitting and domain collapse. Freezing the global encoder ($\theta^*$) preserves anatomical feature geometry and enables zero-backpropagation deployment on edge hardware.
+
+#### Track 5: Federated Maturation (`experiments/ablation_studies/round49_vs_round99/`)
+- Compared intermediate representation quality at Round 49 vs Round 99.
+- **Finding**: Class prototypes in raw latent space move from significant overlap ($\cos(c_0, c_1) \approx 0.998$) at Round 49 to distinct separability at Round 99, confirming steady federated self-supervised feature maturation.
+
+#### Track 6: Model Capacity Scaling (`experiments/vit_small/`)
+- Evaluated the **ViT-Small** (`vit_small_patch16_224`, 384-dim, ~22M parameters) backbone to analyze scaling laws for federated medical self-supervised learning.
+- Detailed in [`experiments/vit_small/README.md`](experiments/vit_small/README.md).
+
+---
+
+### 🗺️ "Where to Find What" Quick Lookup
+
+| If you are looking for... | Exact File / Directory Path |
+| :--- | :--- |
+| **Tracked 100-Round DP Checkpoint** | [`experiments/vit_tiny_dp_experiment/checkpoints/flame_round_099.pt`](experiments/vit_tiny_dp_experiment/checkpoints/flame_round_099.pt) |
+| **Production K=20 Adapted Head** | [`experiments/models/optimal_proto_head_k20.pt`](experiments/models/optimal_proto_head_k20.pt) |
+| **With DP vs. Without DP Report** | [`experiments/vit_tiny_dp_experiment/results/results.md`](experiments/vit_tiny_dp_experiment/results/results.md) |
+| **With DP vs. Without DP JSON** | [`experiments/vit_tiny_dp_experiment/results/dp_vs_nondp_comparison.json`](experiments/vit_tiny_dp_experiment/results/dp_vs_nondp_comparison.json) |
+| **100-Round DP Loss & Privacy Log** | [`experiments/vit_tiny_dp_experiment/logs/training_log_summary.json`](experiments/vit_tiny_dp_experiment/logs/training_log_summary.json) |
+| **K-Shot Scaling Ablation Table** | [`experiments/ablation_studies/prototypical_head/4_k_shot_scaling/final_chosen_head_summary.md`](experiments/ablation_studies/prototypical_head/4_k_shot_scaling/final_chosen_head_summary.md) |
+| **7 Prototypical Ablation Reports** | [`experiments/ablation_studies/prototypical_head/`](experiments/ablation_studies/prototypical_head/) |
+| **ViT-Small 384-dim Scaling Guide** | [`experiments/vit_small/README.md`](experiments/vit_small/README.md) |
+| **Research Audit Verification Log** | [`experiments/logs/research_audit_report.json`](experiments/logs/research_audit_report.json) |
+| **IEEE Publication Figures (300 DPI)** | [`paper_assets/figures/`](paper_assets/figures/) |
+
+---
+
 ## 📁 Repository Structure
 
 ```
