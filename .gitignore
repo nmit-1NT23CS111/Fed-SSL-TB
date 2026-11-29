@@ -20,6 +20,10 @@ experiments/checkpoints/main_stage1_vit_small_384/*
 !experiments/checkpoints/main_stage1_vit_small_384/.gitkeep
 experiments/vit_small/checkpoints/*.zip
 experiments/vit_small/checkpoints/*.pt
+experiments/vit_tiny_dp_experiment/checkpoints/*
+!experiments/vit_tiny_dp_experiment/checkpoints/flame_round_099.pt
+!experiments/vit_tiny_dp_experiment/checkpoints/optimal_proto_head_k20.pt
+experiments/vit_tiny_dp_experiment/logs/training_log.json
 experiments/logs/*.pt
 experiments/logs/encoder_diagnostic_*.json
 experiments/logs/research_audit_*.json
@@ -27,6 +31,9 @@ experiments/logs/research_audit_*.json
 *.pth
 *.zip
 !experiments/checkpoints/main_stage1_vit_small_384/flame_round_055.pt
+!experiments/vit_tiny_dp_experiment/checkpoints/flame_round_099.pt
+!experiments/vit_tiny_dp_experiment/checkpoints/optimal_proto_head_k20.pt
+!experiments/models/optimal_proto_head_k20.pt
 *.txt
 !requirements.txt
 !PROJECT_DOCUMENTATION.md

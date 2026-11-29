@@ -28,11 +28,36 @@ from src.models.encoder import get_encoder
 from src.models.proto_head import PrototypicalHead
 from src.utils.metrics import evaluate
 
+import argparse
+
+parser = argparse.ArgumentParser(description="Evaluate K-shot prototypical adaptation on ViT-Tiny checkpoints")
+parser.add_argument(
+    "--checkpoint",
+    type=str,
+    default="experiments/vit_tiny_dp_experiment/checkpoints/flame_round_099.pt",
+    help="Path to federated checkpoint (.pt file)",
+)
+parser.add_argument(
+    "--save-head",
+    action="store_true",
+    help="Save the optimal K=20 adapted prototypical head to experiments/models/optimal_proto_head_k20.pt",
+)
+args = parser.parse_args()
+
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 print(f"Executing on device: {device}")
 
 # 1. Load Frozen ViT-Tiny Encoder
-checkpoint_path = Path("experiments/stage2_round099_checkpoint/flame_round_099.pt")
+checkpoint_path = Path(args.checkpoint)
+if not checkpoint_path.exists():
+    fallback = Path("experiments/stage2_round099_checkpoint/flame_round_099.pt")
+    if fallback.exists():
+        print(f"Warning: {checkpoint_path} not found. Falling back to {fallback}")
+        checkpoint_path = fallback
+    else:
+        raise FileNotFoundError(f"Checkpoint not found at {checkpoint_path}")
+
+print(f"Loading checkpoint from: {checkpoint_path}")
 ckpt = torch.load(checkpoint_path, map_location=device, weights_only=False)
 encoder = get_encoder("vit_tiny", embed_dim=192).to(device)
 encoder.load_state_dict(ckpt["encoder_state_dict"])
@@ -138,6 +163,30 @@ for k in k_values:
         "sh_f1": m_sh_42["f1"], "mo_auc": m_mo_42["auc"]
     })
     print(f"K = {k:<6} | {'Single Head (s42)':<18} | {m_sh_42['auc']*100:>12.2f}% | {m_sh_42['accuracy']*100:>8.2f}% | {m_sh_42['sensitivity']*100:>10.2f}% | {m_sh_42['specificity']*100:>10.2f}% | {m_mo_42['auc']*100:>8.2f}%")
+    
+    # Save optimal head checkpoint if requested and k == 20
+    if k == 20 and args.save_head:
+        with torch.no_grad():
+            sz_norm = head_42.projection(sh_z[s_idx].to(device))
+            p0 = sz_norm[sh_y[s_idx].to(device) == 0].mean(dim=0)
+            p1 = sz_norm[sh_y[s_idx].to(device) == 1].mean(dim=0)
+            protos = torch.stack([p0, p1])
+            save_payload = {
+                "proto_head_state_dict": head_42.state_dict(),
+                "prototypes": protos.cpu(),
+                "support_indices": s_idx.cpu(),
+                "embed_dim": 192,
+                "projection_dim": 128,
+                "num_classes": 2,
+                "temperature": 10.0,
+                "k_shot": 20,
+                "seed": 42,
+            }
+            save_dir = Path("experiments/models")
+            save_dir.mkdir(parents=True, exist_ok=True)
+            head_save_path = save_dir / "optimal_proto_head_k20.pt"
+            torch.save(save_payload, head_save_path)
+            print(f"  [Artifact] Saved optimal K=20 prototypical head to {head_save_path}")
     
     # 2. Multi-Seed Runs and Ensemble
     seed_sh_aucs, seed_sh_accs, seed_sh_sens, seed_sh_specs = [], [], [], []

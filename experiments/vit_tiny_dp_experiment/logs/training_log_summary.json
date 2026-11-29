@@ -1,0 +1,1652 @@
+[
+  {
+    "round": 0,
+    "mean_ssl_loss": 0.6580679483886992,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 1,
+    "mean_ssl_loss": 0.5312021632258274,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 2,
+    "mean_ssl_loss": 0.45121824290403667,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 3,
+    "mean_ssl_loss": 0.3954317334957983,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 4,
+    "mean_ssl_loss": 0.3495487599435888,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 5,
+    "mean_ssl_loss": 0.31113207707302887,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 6,
+    "mean_ssl_loss": 0.2921743758055717,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 7,
+    "mean_ssl_loss": 0.2721665486911208,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 8,
+    "mean_ssl_loss": 0.25824659205473904,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 9,
+    "mean_ssl_loss": 0.2608539050177511,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 10,
+    "mean_ssl_loss": 0.2427155289742738,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 11,
+    "mean_ssl_loss": 0.23741246266687477,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 12,
+    "mean_ssl_loss": 0.22752116876338396,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 13,
+    "mean_ssl_loss": 0.22395965849463512,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 14,
+    "mean_ssl_loss": 0.22208715680736554,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 15,
+    "mean_ssl_loss": 0.22017744390018562,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 16,
+    "mean_ssl_loss": 0.2101999795586642,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 17,
+    "mean_ssl_loss": 0.20614271254089095,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 18,
+    "mean_ssl_loss": 0.20320431942620093,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 19,
+    "mean_ssl_loss": 0.19632402772181298,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 20,
+    "mean_ssl_loss": 0.19606663842641153,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 21,
+    "mean_ssl_loss": 0.18983020925521513,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 22,
+    "mean_ssl_loss": 0.18831387121529838,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 23,
+    "mean_ssl_loss": 0.18276549019145857,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 24,
+    "mean_ssl_loss": 0.18304644758687777,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 25,
+    "mean_ssl_loss": 0.18034793068208055,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 26,
+    "mean_ssl_loss": 0.18063228540356596,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 27,
+    "mean_ssl_loss": 0.1771016254882968,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 28,
+    "mean_ssl_loss": 0.17304644728867985,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 29,
+    "mean_ssl_loss": 0.17460697279350373,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 30,
+    "mean_ssl_loss": 0.1703870164132269,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 31,
+    "mean_ssl_loss": 0.1706351219213254,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 32,
+    "mean_ssl_loss": 0.16972948765747592,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 33,
+    "mean_ssl_loss": 0.1698897035233404,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 34,
+    "mean_ssl_loss": 0.16834982825243489,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 35,
+    "mean_ssl_loss": 0.16485179682284118,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 36,
+    "mean_ssl_loss": 0.1640800355548077,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 37,
+    "mean_ssl_loss": 0.16342470287337615,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 38,
+    "mean_ssl_loss": 0.16380320537215137,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 39,
+    "mean_ssl_loss": 0.16593516998751917,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 40,
+    "mean_ssl_loss": 0.16299807516716866,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 41,
+    "mean_ssl_loss": 0.15913326373868705,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 42,
+    "mean_ssl_loss": 0.1605675279408379,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 43,
+    "mean_ssl_loss": 0.15729826852357318,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 44,
+    "mean_ssl_loss": 0.15675000210344964,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 45,
+    "mean_ssl_loss": 0.15772919445946654,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 46,
+    "mean_ssl_loss": 0.15758917306432735,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 47,
+    "mean_ssl_loss": 0.15580479992823823,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 48,
+    "mean_ssl_loss": 0.15750662174037472,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 49,
+    "mean_ssl_loss": 0.15515178578441788,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 50,
+    "mean_ssl_loss": 0.1542876295141634,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 51,
+    "mean_ssl_loss": 0.15472494500577508,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 52,
+    "mean_ssl_loss": 0.15477803968920914,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 53,
+    "mean_ssl_loss": 0.1540173067612626,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 54,
+    "mean_ssl_loss": 0.15342535490932044,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 55,
+    "mean_ssl_loss": 0.1519411010906944,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 56,
+    "mean_ssl_loss": 0.15273327623955807,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 57,
+    "mean_ssl_loss": 0.1484086576491169,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 58,
+    "mean_ssl_loss": 0.1516716540126664,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 59,
+    "mean_ssl_loss": 0.15111224408249474,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 60,
+    "mean_ssl_loss": 0.1505914760268801,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 61,
+    "mean_ssl_loss": 0.1517652176690987,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 62,
+    "mean_ssl_loss": 0.14793817078634489,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 63,
+    "mean_ssl_loss": 0.14798034479686242,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 64,
+    "mean_ssl_loss": 0.1482372611491092,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 65,
+    "mean_ssl_loss": 0.14919446665064617,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 66,
+    "mean_ssl_loss": 0.14541702407119264,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 67,
+    "mean_ssl_loss": 0.14712757759334077,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 68,
+    "mean_ssl_loss": 0.14601277524819287,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 69,
+    "mean_ssl_loss": 0.14568203220285064,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 70,
+    "mean_ssl_loss": 0.14467745886995953,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 71,
+    "mean_ssl_loss": 0.14372424786505522,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 72,
+    "mean_ssl_loss": 0.14327735117997614,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 73,
+    "mean_ssl_loss": 0.1415851376376358,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 74,
+    "mean_ssl_loss": 0.14517406875595448,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 75,
+    "mean_ssl_loss": 0.1452140006537717,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 76,
+    "mean_ssl_loss": 0.14362067212228202,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 77,
+    "mean_ssl_loss": 0.14167369317741665,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 78,
+    "mean_ssl_loss": 0.14054272968976045,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 79,
+    "mean_ssl_loss": 0.14136456811578485,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 80,
+    "mean_ssl_loss": 0.1409735972103118,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 81,
+    "mean_ssl_loss": 0.13910583750261493,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 82,
+    "mean_ssl_loss": 0.14076238510725164,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 83,
+    "mean_ssl_loss": 0.13866123895602112,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 84,
+    "mean_ssl_loss": 0.14018775727005267,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 85,
+    "mean_ssl_loss": 0.13799135856439837,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 86,
+    "mean_ssl_loss": 0.13908507578038204,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 87,
+    "mean_ssl_loss": 0.13753252486000062,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 88,
+    "mean_ssl_loss": 0.13786627972058438,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 89,
+    "mean_ssl_loss": 0.1387781083280645,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 90,
+    "mean_ssl_loss": 0.13703821758429371,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 91,
+    "mean_ssl_loss": 0.13647936726051124,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 92,
+    "mean_ssl_loss": 0.1346587168896264,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 93,
+    "mean_ssl_loss": 0.13483768897346082,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 94,
+    "mean_ssl_loss": 0.13517254940313,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 95,
+    "mean_ssl_loss": 0.13685959848349205,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 96,
+    "mean_ssl_loss": 0.13600713476028267,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 97,
+    "mean_ssl_loss": 0.13582007831481963,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 98,
+    "mean_ssl_loss": 0.1353178096484638,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 99,
+    "mean_ssl_loss": 0.13488071903012444,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 35,
+    "mean_ssl_loss": 0.5480115021546854,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 36,
+    "mean_ssl_loss": 0.5435543580677938,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 37,
+    "mean_ssl_loss": 0.543937134273086,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 38,
+    "mean_ssl_loss": 0.544351041227763,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 39,
+    "mean_ssl_loss": 0.542773473319934,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 40,
+    "mean_ssl_loss": 0.541795303130642,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 41,
+    "mean_ssl_loss": 0.5410625477006608,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 42,
+    "mean_ssl_loss": 0.5358968927094445,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 43,
+    "mean_ssl_loss": 0.5366684660174659,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 44,
+    "mean_ssl_loss": 0.5347679954737314,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 45,
+    "mean_ssl_loss": 0.5361226303609334,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 46,
+    "mean_ssl_loss": 0.5331366358342299,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 47,
+    "mean_ssl_loss": 0.5324836616330624,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 48,
+    "mean_ssl_loss": 0.5348150038912756,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 49,
+    "mean_ssl_loss": 0.5328423120969786,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 50,
+    "mean_ssl_loss": 0.5315859985490191,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 51,
+    "mean_ssl_loss": 0.5337648963722463,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 52,
+    "mean_ssl_loss": 0.5310705787137823,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 53,
+    "mean_ssl_loss": 0.529079445000827,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 54,
+    "mean_ssl_loss": 0.5311328683385176,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 55,
+    "mean_ssl_loss": 0.5300778963985511,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 56,
+    "mean_ssl_loss": 0.5299150777847853,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 57,
+    "mean_ssl_loss": 0.5288892224816417,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 58,
+    "mean_ssl_loss": 0.5308106823792289,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 59,
+    "mean_ssl_loss": 0.5299355632067794,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 60,
+    "mean_ssl_loss": 0.5282854748164872,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 61,
+    "mean_ssl_loss": 0.5266727873331133,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 62,
+    "mean_ssl_loss": 0.5258210514462347,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 63,
+    "mean_ssl_loss": 0.5247506860377997,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 64,
+    "mean_ssl_loss": 0.5257536230278619,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 65,
+    "mean_ssl_loss": 0.5250504545765097,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 66,
+    "mean_ssl_loss": 0.5207038445137278,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 67,
+    "mean_ssl_loss": 0.5227270714097514,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 68,
+    "mean_ssl_loss": 0.5223201555376089,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 69,
+    "mean_ssl_loss": 0.5184457940335848,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 70,
+    "mean_ssl_loss": 0.5202096562844758,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 71,
+    "mean_ssl_loss": 0.5184584342117758,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 72,
+    "mean_ssl_loss": 0.5196595470146532,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 73,
+    "mean_ssl_loss": 0.5203392673543417,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 74,
+    "mean_ssl_loss": 0.5175406189590794,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 75,
+    "mean_ssl_loss": 0.5173498888756235,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 76,
+    "mean_ssl_loss": 0.5176809346882282,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 77,
+    "mean_ssl_loss": 0.5194262114911051,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 78,
+    "mean_ssl_loss": 0.5179771305729387,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 79,
+    "mean_ssl_loss": 0.5172809495343548,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 80,
+    "mean_ssl_loss": 0.5147139822171392,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 81,
+    "mean_ssl_loss": 0.5144102217466578,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 82,
+    "mean_ssl_loss": 0.5171993585254608,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 83,
+    "mean_ssl_loss": 0.5137280881542852,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 84,
+    "mean_ssl_loss": 0.5108199847757209,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 85,
+    "mean_ssl_loss": 0.5122170951847469,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 86,
+    "mean_ssl_loss": 0.5099748270983391,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 87,
+    "mean_ssl_loss": 0.5104645428101303,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 88,
+    "mean_ssl_loss": 0.5088775807421977,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 89,
+    "mean_ssl_loss": 0.5084437248955505,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 90,
+    "mean_ssl_loss": 0.5117660262045702,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 91,
+    "mean_ssl_loss": 0.5105165973223246,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 92,
+    "mean_ssl_loss": 0.5095673613450984,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 93,
+    "mean_ssl_loss": 0.5082594863504653,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 94,
+    "mean_ssl_loss": 0.5072985199460873,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 95,
+    "mean_ssl_loss": 0.5060121759055807,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 96,
+    "mean_ssl_loss": 0.5042676900934973,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 97,
+    "mean_ssl_loss": 0.5050987211319551,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 98,
+    "mean_ssl_loss": 0.5039429060295996,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  },
+  {
+    "round": 99,
+    "mean_ssl_loss": 0.503801627391655,
+    "eval_metrics": null,
+    "privacy": {
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "delta": 1e-05
+    }
+  }
+]

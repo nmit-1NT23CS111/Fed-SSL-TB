@@ -1,0 +1,76 @@
+{
+  "title": "Comparative Analysis: Federated ViT-Tiny With DP vs Without DP",
+  "backbone": "ViT-Tiny (192-dim, 80% masking MAE)",
+  "privacy_specification": {
+    "with_dp": {
+      "enabled": true,
+      "max_grad_norm": 1.0,
+      "noise_multiplier": 1.1,
+      "target_delta": 1e-05,
+      "accountant": "R\u00e9nyi Differential Privacy (RDP)",
+      "sampling_scheme": "shuffle_without_replacement"
+    },
+    "without_dp": {
+      "enabled": false,
+      "max_grad_norm": null,
+      "noise_multiplier": 0.0,
+      "privacy_loss": "None (Standard FL)"
+    }
+  },
+  "comparative_metrics_k20": {
+    "without_dp": {
+      "single_head_seed42": {
+        "auc": 0.8281,
+        "accuracy": 0.7701,
+        "sensitivity": 0.7627,
+        "specificity": 0.7778,
+        "montgomery_auc": 0.536
+      },
+      "multi_seed_mean": {
+        "auc": 0.8355,
+        "auc_std": 0.0229,
+        "accuracy": 0.7701,
+        "accuracy_std": 0.0224
+      },
+      "five_head_ensemble": {
+        "auc": 0.8497,
+        "peak_auc": 0.8519,
+        "accuracy": 0.8029,
+        "sensitivity": 0.764,
+        "specificity": 0.8439,
+        "f1": 0.7979,
+        "montgomery_auc": 0.5502
+      }
+    },
+    "with_dp": {
+      "single_head_seed42": {
+        "auc": 0.8178,
+        "accuracy": 0.7749,
+        "sensitivity": 0.7342,
+        "specificity": 0.817,
+        "montgomery_auc": 0.5571
+      },
+      "multi_seed_mean": {
+        "auc": 0.771,
+        "auc_std": 0.047,
+        "accuracy": 0.7257,
+        "accuracy_std": 0.0407
+      },
+      "five_head_ensemble": {
+        "auc": 0.8084,
+        "accuracy": 0.7588,
+        "sensitivity": 0.7262,
+        "specificity": 0.794,
+        "montgomery_auc": 0.5707
+      }
+    },
+    "privacy_utility_tradeoff": {
+      "auc_delta_single_head": "-1.03%",
+      "accuracy_delta_single_head": "+0.48%",
+      "specificity_delta_single_head": "+3.92%",
+      "auc_delta_ensemble": "-4.13%",
+      "accuracy_delta_ensemble": "-4.41%",
+      "montgomery_ood_auc_delta": "+2.05%"
+    }
+  }
+}

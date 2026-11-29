@@ -61,9 +61,10 @@ def main():
         print(f"[FineTune] Loading checkpoint: {checkpoint} | backbone={backbone}, embed_dim={embed_dim}")
         encoder = get_encoder(backbone, embed_dim)
         encoder.load_state_dict(state.get("encoder_state_dict", state))
+        encoder = encoder.to(device)
     else:
         print(f"[FineTune] Initializing randomly initialized encoder | backbone={backbone}, embed_dim={embed_dim}")
-        encoder = get_encoder(backbone, embed_dim)
+        encoder = get_encoder(backbone, embed_dim).to(device)
     transform = get_eval_transform(config.data.image_size)
     shenzhen = ShenzhenDataset(config.data.shenzhen_path, transform=transform, image_size=config.data.image_size)
     montgomery = MontgomeryDataset(config.data.montgomery_path, transform=transform, image_size=config.data.image_size)
